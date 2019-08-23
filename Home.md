@@ -2,4 +2,4 @@
 
 [centos7安装docker](https://github.com/JB3cm/docker-installation/wiki/centos7)
 
-[buntu18.04安装docker](https://github.com/JB3cm/docker-installation/wiki/buntu18.04)
+[ubuntu18.04安装docker](https://github.com/JB3cm/docker-installation/wiki/ubuntu18.04)
