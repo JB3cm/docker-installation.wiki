@@ -18,7 +18,7 @@
 ```yum list docker-ce --showduplicates|sort -r```
 
 
-* 如果不指定版本会自动安装最新版本
+* 安装，如果不指定版本会自动安装最新版本
 
 ```yum install -y docker-ce-18.06.3.ce-3.el7```
 
